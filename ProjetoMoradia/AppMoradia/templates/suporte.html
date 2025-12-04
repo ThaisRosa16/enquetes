@@ -22,10 +22,10 @@
     {% block content %}
 
 <div class="dashboard">
-    <h2 class="dashboard-title">Coordenadores e Síndicos:</h2>
+    <h2 class="dashboard-title">Coordenadores:</h2>
     <div class="lista-usuarios">
         {% for user in usuarios %}
-            {% if user.tipo == 'COORDENADOR' or user.tipo == 'SÍNDICO' %}
+            {% if user.tipo == 'COORDENADOR' %}
                 <div class="card-usuario">
                     <p><strong>Nome:</strong> {{ user.first_name }} ({{ user.tipo }})</p>
                     <p><strong>Email:</strong> <a href="mailto:{{ user.email }}">{{ user.email }}</a></p>

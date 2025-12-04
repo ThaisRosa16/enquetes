@@ -70,9 +70,7 @@
                 <td>
                     
                     <select name="tipo"  class="select-tipo">
-                        <option value="VISITANTE" {% if user.tipo == 'VISITANTE' %}selected{% endif %}>Visitante</option>
-                        <option value="RESIDENTE" {% if user.tipo == 'RESIDENTE' %}selected{% endif %}>Residente</option>
-                        <option value="SÍNDICO" {% if user.tipo == 'SÍNDICO' %}selected{% endif %}>Síndico</option>
+                        <option value="VISITANTE" {% if user.tipo == 'VISITANTE' %}selected{% endif %}>Usuário</option>
                         <option value="COORDENADOR" {% if user.tipo == 'COORDENADOR' %}selected{% endif %}>Coordenador</option>
                     </select>
 
